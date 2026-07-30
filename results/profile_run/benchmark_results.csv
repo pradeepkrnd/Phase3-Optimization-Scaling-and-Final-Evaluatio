@@ -1,0 +1,2 @@
+dataset_size,baseline_lookup_ms,optimized_lookup_ms,baseline_recommend_ms,optimized_recommend_cached_ms,baseline_build_peak_mb,optimized_build_peak_mb,lookup_speedup,recommend_speedup
+10000,0.159898,0.000831,0.538252,0.002283,1.0066452026367188,2.0833969116210938,192.41636582430806,235.7652212001752

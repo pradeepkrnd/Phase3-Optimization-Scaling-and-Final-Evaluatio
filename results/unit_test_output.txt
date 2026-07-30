@@ -1,0 +1,10 @@
+test_baseline_and_optimized_same_result (test_phase3.Phase3Tests.test_baseline_and_optimized_same_result) ... ok
+test_cache_hit_and_invalidation (test_phase3.Phase3Tests.test_cache_hit_and_invalidation) ... ok
+test_lookup_existing_and_missing (test_phase3.Phase3Tests.test_lookup_existing_and_missing) ... ok
+test_negative_inventory_rejected (test_phase3.Phase3Tests.test_negative_inventory_rejected) ... ok
+test_recommend_excludes_out_of_stock (test_phase3.Phase3Tests.test_recommend_excludes_out_of_stock) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

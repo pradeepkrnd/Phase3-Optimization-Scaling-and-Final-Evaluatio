@@ -1,0 +1,60 @@
+{
+  "dataset_size": 10000,
+  "baseline_lookup_ms": 0.159898,
+  "optimized_lookup_ms": 0.000831,
+  "baseline_recommend_ms": 0.538252,
+  "optimized_recommend_cached_ms": 0.002283,
+  "baseline_build_peak_mb": 1.0066452026367188,
+  "optimized_build_peak_mb": 2.0833969116210938,
+  "lookup_speedup": 192.41636582430806,
+  "recommend_speedup": 235.7652212001752
+}
+         1176861 function calls (976793 primitive calls) in 0.469 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      5/1    0.000    0.000    0.469    0.469 {built-in method builtins.exec}
+        1    0.000    0.000    0.469    0.469 phase3_optimization.py:1(<module>)
+        1    0.001    0.001    0.466    0.466 phase3_optimization.py:208(main)
+        1    0.000    0.000    0.464    0.464 phase3_optimization.py:148(benchmark)
+        4    0.035    0.009    0.390    0.098 phase3_optimization.py:126(clone_products)
+    40000    0.019    0.000    0.351    0.000 dataclasses.py:1338(asdict)
+240000/40000    0.141    0.000    0.319    0.000 dataclasses.py:1362(_asdict_inner)
+        2    0.001    0.000    0.288    0.144 phase3_optimization.py:139(peak_memory_mb)
+    40001    0.122    0.000    0.159    0.000 dataclasses.py:1308(fields)
+        1    0.000    0.000    0.158    0.158 phase3_optimization.py:166(<lambda>)
+        1    0.000    0.000    0.127    0.127 phase3_optimization.py:167(<lambda>)
+        1    0.012    0.012    0.044    0.044 phase3_optimization.py:111(generate_products)
+    10000    0.002    0.000    0.021    0.000 random.py:336(randint)
+   240006    0.020    0.000    0.020    0.000 dataclasses.py:1323(<genexpr>)
+   240084    0.019    0.000    0.019    0.000 {built-in method builtins.getattr}
+        2    0.009    0.004    0.019    0.009 phase3_optimization.py:80(__init__)
+    10000    0.006    0.000    0.018    0.000 random.py:295(randrange)
+    40003    0.014    0.000    0.014    0.000 {method 'values' of 'dict' objects}
+    40000    0.010    0.000    0.013    0.000 dataclasses.py:1326(_is_dataclass_instance)
+    20008    0.010    0.000    0.010    0.000 {method 'add' of 'set' objects}
+    10000    0.007    0.000    0.010    0.000 random.py:245(_randbelow_with_getrandbits)
+    80038    0.006    0.000    0.006    0.000 {built-in method builtins.hasattr}
+        4    0.000    0.000    0.006    0.002 phase3_optimization.py:130(timed)
+    50000    0.005    0.000    0.005    0.000 <string>:2(__init__)
+    10000    0.004    0.000    0.005    0.000 random.py:498(uniform)
+        7    0.000    0.000    0.004    0.001 phase3_optimization.py:164(<lambda>)
+        7    0.001    0.000    0.004    0.001 phase3_optimization.py:45(recommend)
+    10000    0.004    0.000    0.004    0.000 {built-in method builtins.round}
+        8    0.002    0.000    0.003    0.000 {method 'sort' of 'list' objects}
+      5/3    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap>:1349(_find_and_load)
+      5/3    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+    20000    0.002    0.000    0.002    0.000 {method 'random' of '_random.Random' objects}
+    30000    0.002    0.000    0.002    0.000 {built-in method _operator.index}
+      5/3    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap>:911(_load_unlocked)
+       11    0.000    0.000    0.002    0.000 phase3_optimization.py:162(<lambda>)
+       11    0.002    0.000    0.002    0.000 phase3_optimization.py:32(get_product)
+        3    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap_external>:1020(exec_module)
+        2    0.002    0.001    0.002    0.001 {built-in method _tracemalloc.stop}
+    10229    0.001    0.000    0.001    0.000 {method 'getrandbits' of '_random.Random' objects}
+        3    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1093(get_code)
+     8736    0.001    0.000    0.001    0.000 phase3_optimization.py:47(<lambda>)
+    10000    0.001    0.000    0.001    0.000 {method 'bit_length' of 'int' objects}
+        3    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:782(_compile_bytecode)
+        8    0.000    0.000    0.001    0.000 phase3_optimization.py:99(recommend)

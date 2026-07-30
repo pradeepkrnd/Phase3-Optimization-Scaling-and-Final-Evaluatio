@@ -1,0 +1,9 @@
+{
+  "products": 200000,
+  "operations": 50000,
+  "successful_operations": 50000,
+  "elapsed_seconds": 0.0383,
+  "operations_per_second": 1305919.95,
+  "cache_hits": 9999,
+  "cache_misses": 1
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "dataset_size": 10000,
+    "baseline_lookup_ms": 0.159898,
+    "optimized_lookup_ms": 0.000831,
+    "baseline_recommend_ms": 0.538252,
+    "optimized_recommend_cached_ms": 0.002283,
+    "baseline_build_peak_mb": 1.0066452026367188,
+    "optimized_build_peak_mb": 2.0833969116210938,
+    "lookup_speedup": 192.41636582430806,
+    "recommend_speedup": 235.7652212001752
+  }
+]
